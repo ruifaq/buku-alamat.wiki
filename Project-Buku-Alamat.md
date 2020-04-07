@@ -47,6 +47,56 @@ Kali ini kita akan membuat sebuah project baru dengan menggunakan template angul
 16. Kemudian kita akan menambahkan komponen baru untuk membuat desain dialog, caranya adalah masuk ke dalam cmd dan masukkan perintah ng generate component tambah-alamat.
 ![16](https://user-images.githubusercontent.com/62318423/78619884-bb463200-78a8-11ea-8ccb-5b3a4c81ba35.png)
 
+17.
+![16](https://user-images.githubusercontent.com/62318423/78666185-2cb1cf00-7901-11ea-80ba-807771d6928f.png)
+
+18.
+![17](https://user-images.githubusercontent.com/62318423/78666199-31768300-7901-11ea-9cae-12b07c3cea20.png)
+
+19.
+![18](https://user-images.githubusercontent.com/62318423/78666210-33d8dd00-7901-11ea-91e9-47c380c00eec.png)
+
+20.
+![19](https://user-images.githubusercontent.com/62318423/78666251-43582600-7901-11ea-9c5a-f2d29100d6a0.png)
+
+21.
+![20](https://user-images.githubusercontent.com/62318423/78666277-4fdc7e80-7901-11ea-9dd9-6cec1b6e8114.png)
+
+22.
+![21](https://user-images.githubusercontent.com/62318423/78666286-54089c00-7901-11ea-8213-fc8ff86f0405.png)
+
+23.
+![22](https://user-images.githubusercontent.com/62318423/78666293-566af600-7901-11ea-8222-75f631e382ea.png)
+
+24.
+![23](https://user-images.githubusercontent.com/62318423/78666300-59fe7d00-7901-11ea-84b0-ecf22a113700.png)
+
+25.
+![24](https://user-images.githubusercontent.com/62318423/78666312-5ec33100-7901-11ea-98f8-9bf45a2fecc6.png)
+
+26.
+![25](https://user-images.githubusercontent.com/62318423/78666257-45ba8000-7901-11ea-8bfb-390c2d457e62.png)
+
+27.
+![26](https://user-images.githubusercontent.com/62318423/78666334-68e52f80-7901-11ea-94cd-4f8210f642eb.png)
+
+28.
+![27](https://user-images.githubusercontent.com/62318423/78666343-6c78b680-7901-11ea-8461-10133e1cd2a9.png)
+
+29.
+![28](https://user-images.githubusercontent.com/62318423/78666352-6f73a700-7901-11ea-91e9-fd4706454174.png)
+
+30.
+![29](https://user-images.githubusercontent.com/62318423/78666359-726e9780-7901-11ea-8227-a4b2851bbd69.png)
+
+31.
+![30](https://user-images.githubusercontent.com/62318423/78666365-75698800-7901-11ea-91ba-635c52b39bb6.png)
+
+32.
+![31](https://user-images.githubusercontent.com/62318423/78666375-78647880-7901-11ea-8ec1-375c35ce75ba.png)
+
+33.
+![32](https://user-images.githubusercontent.com/62318423/78666383-7b5f6900-7901-11ea-8771-1be5d8ff5009.png)
 
 
 
